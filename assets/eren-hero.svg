@@ -1,1 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0d12"/>
+      <stop offset="50%" stop-color="#0f141c"/>
+      <stop offset="100%" stop-color="#0b0e14"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#1e293b" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#475569" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="60%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#64748b" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#94a3b8" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#64748b" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ambientTop" cx="50%" cy="0%" r="65%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
 
+  <rect x="1.5" y="1.5" width="897" height="227" rx="14" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.2"/>
+  <rect x="1.5" y="1.5" width="897" height="227" rx="14" fill="url(#ambientTop)"/>
+
+  <g stroke="#94a3b8" stroke-opacity="0.035" stroke-width="1">
+    <line x1="0" y1="57" x2="900" y2="57"/>
+    <line x1="0" y1="115" x2="900" y2="115"/>
+    <line x1="0" y1="173" x2="900" y2="173"/>
+    <line x1="225" y1="0" x2="225" y2="230"/>
+    <line x1="450" y1="0" x2="450" y2="230"/>
+    <line x1="675" y1="0" x2="675" y2="230"/>
+  </g>
+
+  <text x="450" y="52" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="3.5" fill="#64748b">
+    MANAGEMENT INFORMATION SYSTEMS
+  </text>
+
+  <text x="450" y="106" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="0.8" fill="url(#nameGrad)">
+    Mehmet Eren Kıvrak
+  </text>
+
+  <rect x="270" y="126" width="360" height="1" fill="url(#lineGrad)"/>
+
+  <text x="450" y="156" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" letter-spacing="1.6" fill="#94a3b8">
+    FULL-STACK ENGINEERING   ·   APPLIED AI &amp; SYSTEMS   ·   IT LEADERSHIP
+  </text>
+
+  <g transform="translate(450, 190)">
+    <rect x="-245" y="-15" width="490" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="-224" cy="-1" r="3" fill="#60a5fa"/>
+    <text x="6" y="3" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" letter-spacing="0.4" fill="#cbd5e1">
+      Hatay Mustafa Kemal University  —  MIS (GPA 3.56) &amp; Software Systems
+    </text>
+  </g>
+</svg>

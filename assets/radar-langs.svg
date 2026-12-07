@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 350" width="440" height="350">
+  <defs>
+    <linearGradient id="bg_langs" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0e14"/>
+      <stop offset="100%" stop-color="#111620"/>
+    </linearGradient>
+    <linearGradient id="poly_langs" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#94a3b8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0.12"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="438" height="348" rx="12" fill="url(#bg_langs)" stroke="#21262d" stroke-width="1.2"/>
+
+  <text x="24" y="32" font-family="'Segoe UI', -apple-system, sans-serif" font-size="14.5" font-weight="600" letter-spacing="0.3" fill="#f1f5f9">Technical Stack Proficiency</text>
+  <text x="24" y="49" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" fill="#64748b">Languages, Frameworks &amp; Data Systems</text>
+
+  <g>
+    <polygon points="220,175 239.9,186.5 239.9,209.5 220,221 200.1,209.5 200.1,186.5" fill="none" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1"/>
+    <polygon points="220,152 259.8,175 259.8,221 220,244 180.2,221 180.2,175" fill="none" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1"/>
+    <polygon points="220,129 279.8,163.5 279.8,232.5 220,267 160.2,232.5 160.2,163.5" fill="none" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1"/>
+    <polygon points="220,106 299.7,152 299.7,244 220,290 140.3,244 140.3,152" fill="none" stroke="#94a3b8" stroke-opacity="0.22" stroke-width="1"/>
+    <line x1="220" y1="198" x2="220" y2="106" stroke="#94a3b8" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="220" y1="198" x2="299.7" y2="152" stroke="#94a3b8" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="220" y1="198" x2="299.7" y2="244" stroke="#94a3b8" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="220" y1="198" x2="220" y2="290" stroke="#94a3b8" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="220" y1="198" x2="140.3" y2="244" stroke="#94a3b8" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="220" y1="198" x2="140.3" y2="152" stroke="#94a3b8" stroke-opacity="0.12" stroke-width="1"/>
+
+    <polygon points="220,113.4 292.5,156.1 291.7,239.4 220,279.0 151.5,237.6 148.3,156.6" fill="url(#poly_langs)" stroke="#94a3b8" stroke-width="1.8"/>
+
+    <circle cx="220" cy="113.4" r="3.6" fill="#94a3b8" stroke="#0d1117" stroke-width="1.5"/>
+    <text x="220" y="84" text-anchor="middle" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">TypeScript / JS</text>
+    <text x="220" y="97" text-anchor="middle" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10" font-weight="600" fill="#94a3b8">92%</text>
+
+    <circle cx="292.5" cy="156.1" r="3.6" fill="#94a3b8" stroke="#0d1117" stroke-width="1.5"/>
+    <text x="318.2" y="142" text-anchor="start" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">React / Next.js</text>
+    <text x="318.2" y="155" text-anchor="start" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10" font-weight="600" fill="#94a3b8">91%</text>
+
+    <circle cx="291.7" cy="239.4" r="3.6" fill="#94a3b8" stroke="#0d1117" stroke-width="1.5"/>
+    <text x="318.2" y="254" text-anchor="start" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">Node.js / Express</text>
+    <text x="318.2" y="267" text-anchor="start" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10" font-weight="600" fill="#94a3b8">90%</text>
+
+    <circle cx="220" cy="279.0" r="3.6" fill="#94a3b8" stroke="#0d1117" stroke-width="1.5"/>
+    <text x="220" y="308" text-anchor="middle" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">Python</text>
+    <text x="220" y="321" text-anchor="middle" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10" font-weight="600" fill="#94a3b8">88%</text>
+
+    <circle cx="151.5" cy="237.6" r="3.6" fill="#94a3b8" stroke="#0d1117" stroke-width="1.5"/>
+    <text x="121.8" y="254" text-anchor="end" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">C / C++</text>
+    <text x="121.8" y="267" text-anchor="end" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10" font-weight="600" fill="#94a3b8">86%</text>
+
+    <circle cx="148.3" cy="156.6" r="3.6" fill="#94a3b8" stroke="#0d1117" stroke-width="1.5"/>
+    <text x="121.8" y="142" text-anchor="end" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">MySQL / SQL</text>
+    <text x="121.8" y="155" text-anchor="end" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10" font-weight="600" fill="#94a3b8">90%</text>
+  </g>
+</svg>

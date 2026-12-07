@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 215" width="900" height="215">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0e14"/>
+      <stop offset="100%" stop-color="#111620"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="213" rx="12" fill="url(#cardBg)" stroke="#21262d" stroke-width="1.2"/>
+
+  <text x="28" y="34" font-family="'Segoe UI', -apple-system, sans-serif" font-size="15" font-weight="600" letter-spacing="0.3" fill="#f1f5f9">
+    Academic &amp; Engineering Focus
+  </text>
+  <text x="872" y="34" text-anchor="end" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="500" fill="#64748b">
+    github.com/mehmeteren2006-crypto
+  </text>
+
+  <g transform="translate(28, 52)">
+    <rect x="0" y="0" width="198" height="78" rx="8" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+    <text x="16" y="25" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1" fill="#64748b">DISCIPLINE</text>
+    <text x="16" y="50" font-family="'Segoe UI', -apple-system, sans-serif" font-size="18.5" font-weight="700" fill="#f8fafc">MIS · 3.56</text>
+    <text x="16" y="67" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" fill="#94a3b8">Management Info. Systems</text>
+  </g>
+
+  <g transform="translate(242, 52)">
+    <rect x="0" y="0" width="198" height="78" rx="8" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+    <text x="16" y="25" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1" fill="#64748b">EXPERIENCE</text>
+    <text x="16" y="50" font-family="'Segoe UI', -apple-system, sans-serif" font-size="18.5" font-weight="700" fill="#f8fafc">Erasmus+ Dev</text>
+    <text x="16" y="67" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" fill="#94a3b8">Smart Leap GmbH · Germany</text>
+  </g>
+
+  <g transform="translate(456, 52)">
+    <rect x="0" y="0" width="198" height="78" rx="8" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+    <text x="16" y="25" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1" fill="#64748b">ENGINEERING</text>
+    <text x="16" y="50" font-family="'Segoe UI', -apple-system, sans-serif" font-size="18.5" font-weight="700" fill="#f8fafc">Full-Stack</text>
+    <text x="16" y="67" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" fill="#94a3b8">Next.js, Node.js &amp; SQL</text>
+  </g>
+
+  <g transform="translate(670, 52)">
+    <rect x="0" y="0" width="202" height="78" rx="8" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+    <text x="16" y="25" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1" fill="#64748b">INTELLIGENCE</text>
+    <text x="16" y="50" font-family="'Segoe UI', -apple-system, sans-serif" font-size="18.5" font-weight="700" fill="#f8fafc">AI &amp; Linux Ops</text>
+    <text x="16" y="67" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" fill="#94a3b8">OpenAI, Local LLMs &amp; IT</text>
+  </g>
+
+  <text x="28" y="156" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="0.4" fill="#94a3b8">
+    Technology Footprint Across Projects &amp; Systems
+  </text>
+
+  <g transform="translate(28, 166)">
+    <rect x="0" y="0" width="316" height="8" rx="4" fill="#60a5fa"/>
+    <rect x="319" y="0" width="200" height="8" rx="2" fill="#818cf8"/>
+    <rect x="522" y="0" width="150" height="8" rx="2" fill="#94a3b8"/>
+    <rect x="675" y="0" width="100" height="8" rx="2" fill="#64748b"/>
+    <rect x="778" y="0" width="66" height="8" rx="4" fill="#475569"/>
+  </g>
+
+  <g transform="translate(28, 194)" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" fill="#94a3b8">
+    <circle cx="5" cy="-4" r="4" fill="#60a5fa"/>
+    <text x="15" y="0">TypeScript / JS 38%</text>
+
+    <circle cx="152" cy="-4" r="4" fill="#818cf8"/>
+    <text x="162" y="0">React / Next.js 24%</text>
+
+    <circle cx="308" cy="-4" r="4" fill="#94a3b8"/>
+    <text x="318" y="0">Node.js &amp; SQL 18%</text>
+
+    <circle cx="464" cy="-4" r="4" fill="#64748b"/>
+    <text x="474" y="0">Python &amp; AI 12%</text>
+
+    <circle cx="602" cy="-4" r="4" fill="#475569"/>
+    <text x="612" y="0">C / C++ &amp; Linux 8%</text>
+  </g>
+</svg>
